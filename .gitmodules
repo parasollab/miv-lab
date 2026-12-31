@@ -1,0 +1,3 @@
+[submodule "planners/lazy-dash"]
+	path = planners/lazy-dash
+	url = https://github.com/parasollab/lazy-dash.git
