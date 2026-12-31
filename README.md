@@ -59,3 +59,9 @@ docs/             pictures
 To add an application, add a folder to `applications/` that explains itself and holds recorded plans. It doesn't use
 files of other applications. Code that a second application needs moves to a folder of its own, like `culture/`.
 MR-TAPS is not public yet. It will be linked in `planners/` when it is.
+
+## License
+
+[MIT](LICENSE). The pictures of Lab exchange and Lab inspection come from
+[Lazy-DaSH](https://github.com/parasollab/lazy-dash), which is under the BSD 3-Clause license. `hardware/gantry_test/` is
+adapted from a package under the Apache License 2.0, see [`hardware/`](hardware/).
