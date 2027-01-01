@@ -60,6 +60,13 @@ To add an application, add a folder to `applications/` that explains itself and 
 files of other applications. Code that a second application needs moves to a folder of its own, like `culture/`.
 MR-TAPS is not public yet. It will be linked in `planners/` when it is.
 
+## Relation to livn
+
+miv-lab is a separate project that uses the released livn package. The part that could be useful in livn itself is kept
+on the [`miv-automation`](https://github.com/parasollab/livn/tree/miv-automation) branch of our livn fork, and we plan to offer
+it to livn later. So far it holds an example that simulates the stimulation steps of a lab plan, with its documentation
+page.
+
 ## License
 
 [MIT](LICENSE). The pictures of Lab exchange and Lab inspection come from

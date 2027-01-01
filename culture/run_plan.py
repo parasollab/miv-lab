@@ -1,7 +1,7 @@
 """Simulate the stimulation steps of a plan with livn and save each one as a recording session.
 
-    python culture/run_plan.py schedule/plans/plan-39-LZ.json sessions/plan-39-LZ
-    python culture/run_plan.py schedule/plans/plan-39-LZ.json sessions/cs4 --culture cs4
+    python culture/run_plan.py applications/lab-schedule/plans/plan-39-LZ.json sessions/plan-39-LZ
+    python culture/run_plan.py applications/lab-schedule/plans/plan-39-LZ.json sessions/cs4 --culture cs4
 
 A culture is one simulated network. Replacing its cells gives it a new one, and all sessions of the same cells
 share a preparation. Media changes, cell moves and the time between the steps are not simulated. The pulses and
